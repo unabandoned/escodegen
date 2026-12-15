@@ -36,7 +36,7 @@
     "devDependencies": {
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
-        "acorn": "8.19.0",
+        "acorn": "8.19.2",
         "esprima": "4.0.1"
     },
     "license": "BSD-2-Clause",
