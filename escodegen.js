@@ -2536,7 +2536,7 @@
 
         fragment = toSourceNodeWhenNeeded(result).toString();
         if (stmt.type === Syntax.Program && !safeConcatenation && newline === '' &&  fragment.charAt(fragment.length - 1) === '\n') {
-            result = sourceMap ? toSourceNodeWhenNeeded(result).replaceRight(/\s+$/, '') : fragment.replace(/\s+$/, '');
+            result = sourceMap ? toSourceNodeWhenNeeded(result).replaceRight(/(?<!\s)\s+$/, '') : fragment.trimEnd();
         }
 
         return toSourceNodeWhenNeeded(result, stmt);
