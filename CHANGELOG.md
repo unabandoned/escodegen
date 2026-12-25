@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.1](https://github.com/unabandoned/escodegen/compare/escodegen-v2.2.0...escodegen-v2.2.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* trim trailing whitespace in linear time ([#18](https://github.com/unabandoned/escodegen/issues/18)) ([05dec7c](https://github.com/unabandoned/escodegen/commit/05dec7ce3ac8f1ec98e1b47c0b47e4388134d266))
+
 ## [2.2.0](https://github.com/unabandoned/escodegen/compare/escodegen-v2.1.0...escodegen-v2.2.0) (2026-10-08)
 
 
